@@ -1,0 +1,196 @@
+/* Reset e base */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  
+  body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: #f0f2f5;
+    color: #333;
+    display: flex;
+    justify-content: center;
+    padding: 30px 15px;
+    min-height: 100vh;
+  }
+  
+  main.conteudo {
+    background: #fff;
+    border-radius: 12px;
+    padding: 30px 35px;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+    max-width: 460px;
+    width: 100%;
+  }
+  
+  /* Cabeçalho */
+  header.cabecalho {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    margin-bottom: 30px;
+  }
+  
+  .cabecalho__icone {
+    width: 50px;
+    height: 50px;
+  }
+  
+  .cabecalho__textos .titulo-principal {
+    font-size: 26px;
+    font-weight: 700;
+    color: #222;
+  }
+  
+  .cabecalho__textos .titulo-secundario {
+    font-size: 16px;
+    color: #666;
+    margin-top: 4px;
+  }
+  
+  /* Campo da senha */
+  section.senha-gerada {
+    margin-bottom: 35px;
+  }
+  
+  .senha-gerada label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 600;
+    font-size: 15px;
+    color: #444;
+  }
+  
+  #campo-senha {
+    width: 100%;
+    padding: 12px 14px;
+    font-size: 20px;
+    border-radius: 8px;
+    border: 1.8px solid #ccc;
+    background-color: #f9f9f9;
+    user-select: all;
+    cursor: text;
+    transition: border-color 0.3s ease;
+  }
+  
+  #campo-senha:focus {
+    outline: none;
+    border-color: rgb(247, 153, 200);
+    background-color: #fff;
+  }
+  
+  /* Parâmetros */
+  section.parametros {
+    border-top: 1px solid #eee;
+    padding-top: 30px;
+  }
+  
+  .parametros__titulo {
+    font-size: 20px;
+    font-weight: 700;
+    color: #222;
+    margin-bottom: 25px;
+  }
+  
+  /* Cada parâmetro */
+  .parametro {
+    margin-bottom: 30px;
+  }
+  
+  .parametro__subtitulo {
+    font-weight: 600;
+    color: #333;
+    margin-bottom: 14px;
+    font-size: 15px;
+  }
+  
+  /* Controle número de caracteres */
+  .parametro__controle {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+  }
+  
+  .parametro__botao {
+    background-color: rgb(252, 197, 220);
+    border: none;
+    color: white;
+    font-size: 24px;
+    font-weight: 700;
+    padding: 8px 15px;
+    border-radius: 7px;
+    cursor: pointer;
+    user-select: none;
+    transition: background-color 0.25s ease;
+  }
+  
+  .parametro__botao:hover {
+    background-color: #ec96b0;
+  }
+  
+  .parametro__quantidade {
+    font-size: 22px;
+    font-weight: 600;
+    min-width: 28px;
+    text-align: center;
+    color: #444;
+  }
+  
+  /* Checkbox estilos */
+  .parametro__checkboxes label {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 15px;
+    color: #444;
+    cursor: pointer;
+    margin-bottom: 12px;
+    user-select: none;
+  }
+  
+  .parametro__checkboxes input[type="checkbox"] {
+    width: 20px;
+    height: 20px;
+    cursor: pointer;
+    accent-color:#ec96b0;
+  }
+  
+  /* Força da senha */
+  .parametro__forca {
+    position: relative;
+    height: 14px;
+    background: #ddd;
+    border-radius: 8px;
+    overflow: hidden;
+    margin-bottom: 14px;
+  }
+  
+  .forca.fraca {
+    position: absolute;
+    left: 0;
+    top: 0;
+    bottom: 0;
+    width: 33%;
+    background-color: #ff6b6b;
+    border-radius: 8px 0 0 8px;
+    transition: width 0.3s ease;
+  }
+  
+  /* Legendas força */
+  .parametro__legenda {
+    display: flex;
+    justify-content: space-between;
+    font-size: 13px;
+    color: #666;
+  }
+  
+  /* Entropia */
+  .entropia {
+    margin-top: 10px;
+    font-weight: 600;
+    font-size: 14px;
+    color: #333;
+    text-align: center;
+  }
+  

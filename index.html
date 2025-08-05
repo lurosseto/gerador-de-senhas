@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gerador de senha</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <main class="conteudo">
+
+        <!-- Cabeçalho do gerador -->
+        <header class="cabecalho">
+            
+            <div class="cabecalho__textos">
+                <h2 class="titulo-principal">Gerador de senhas</h2>
+                <h3 class="titulo-secundario">Gere uma senha aleatória</h3>
+            </div>
+        </header>
+
+        <!-- Campo de exibição da senha -->
+        <section class="senha-gerada">
+            <label for="campo-senha">Senha</label>
+            <input name="senha" type="text" id="campo-senha" readonly>
+        </section>
+
+        <!-- Personalização de senha -->
+        <section class="parametros">
+            <h3 class="parametros__titulo">Personalize sua senha</h3>
+
+            <!-- Número de caracteres -->
+            <div class="parametro">
+                <h4 class="parametro__subtitulo">Número de caracteres</h4>
+                <div class="parametro__controle">
+                    <button class="parametro__botao">-</button>
+                    <p class="parametro__quantidade">12</p>
+                    <button class="parametro__botao">+</button>
+                </div>
+            </div>
+
+            <!-- Características da senha -->
+            <div class="parametro">
+                <h4 class="parametro__subtitulo">Características da senha</h4>
+                <div class="parametro__checkboxes">
+                    <label><input type="checkbox" name="maiusculo" checked> Letras maiúsculas</label>
+                    <label><input type="checkbox" name="minusculo"> Letras minúsculas</label>
+                    <label><input type="checkbox" name="numero"> Números</label>
+                    <label><input type="checkbox" name="simbolo"> Símbolos</label>
+                </div>
+            </div>
+
+            <!-- Força da senha -->
+            <div class="parametro">
+                <h4 class="parametro__subtitulo">Força da senha</h4>
+                <div class="parametro__forca">
+                    <div class="barra"></div>
+                    <div class="forca fraca"></div>
+                </div>
+                <div class="parametro__legenda">
+                    <p>Fraca</p>
+                    <p>Média</p>
+                    <p>Forte</p>
+                </div>
+                <p class="entropia"></p>
+            </div>
+
+        </section>
+    </main>
+
+    <script src="main.js"></script>
+</body>
+
+</html>
